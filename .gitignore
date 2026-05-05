@@ -1,0 +1,9 @@
+venv/
+dist/
+__pycache__/
+build/ 
+
+*.jpeg
+*.png
+*.ico
+*.spec
